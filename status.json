@@ -1,0 +1,1 @@
+{"asOf":"2026-12-19T18:51:04.464Z","log":["quotes: ok in 0.6s","basis: ok in 1.3s","markets: ok in 3.0s","scan-hist: ok in 243.6s","scan: ok in 5.5s","options: fresh (2026-12-19T14:37:07.835Z)","fund: fresh (2026-12-19T14:37:27.815Z)","pulse: ok in 0.8s","news: ok in 54.2s","patterns: ok in 11.0s (98 stocks, 1m–30m)","flow: ok in 0.8s","calendar: ok in 0.1s"]}
